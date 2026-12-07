@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: gestao_documentacao
+
+  datasource:
+    url: jdbc:mysql://localhost:3310/gestaoDocumentacao
+    username: patoroco
+    password: patoroco
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+
+server:
+  port: 6767
+
+
